@@ -295,6 +295,9 @@ PRODUCT_PACKAGES += \
     libwifi-hal-wrapper:64 \
     wlan_assistant
 
+PRODUCT_PACKAGES += \
+    wpa_supplicant.conf
+
 # Wifi configs
 PRODUCT_COPY_FILES += \
     $(call find-copy-subdir-files,*,$(LOCAL_PATH)/configs/wifi/,$(TARGET_COPY_OUT_VENDOR)/etc/wifi)
